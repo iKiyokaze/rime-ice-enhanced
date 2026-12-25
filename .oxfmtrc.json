@@ -1,0 +1,9 @@
+{
+  "ignorePatterns": [
+    "**/*",
+    "!.oxfmtrc.json",
+    "!rime_ice_enhanced.dict.yaml",
+    "!rime_ice.custom.yaml",
+    "!squirrel.custom.yaml"
+  ]
+}

@@ -1,0 +1,13 @@
+patch:
+  "schema/schema_id": rime_ice_enhanced
+  "schema/name": 雾凇拼音·词库扩充版
+  "schema/version": "2026-12-24"
+  "schema/author":
+    - Dvel
+    - Kiyokaze
+  "schema/description": |
+    雾凇拼音
+    https://github.com/iDvel/rime-ice
+    雾凇拼音·词库扩充版
+    https://github.com/iKiyokaze/rime-ice-enhanced
+  "translator/dictionary": rime_ice_enhanced
